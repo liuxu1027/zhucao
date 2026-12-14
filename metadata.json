@@ -1,0 +1,6 @@
+{
+  "name": "筑境3D",
+  "description": "2D/3D交互式室内装修设计应用，支持户型绘制挤出、家具摆放吸附、PBR材质替换、昼夜采光对比与材料清单统计。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

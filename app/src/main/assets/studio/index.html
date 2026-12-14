@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>筑境3D引擎</title>
+  <style>
+    * { box-sizing: border-box; user-select: none; -webkit-user-select: none; touch-action: none; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background-color: #FAF8F5;
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans SC", sans-serif;
+    }
+    #canvas-container {
+      position: relative;
+      width: 100%;
+      height: 100%;
+    }
+    canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+      outline: none;
+    }
+    #labels-layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+    .dim-label {
+      position: absolute;
+      transform: translate(-50%, -50%);
+      background: rgba(255, 255, 255, 0.92);
+      color: #1B2026;
+      border: 1px solid #D6CFC3;
+      border-radius: 6px;
+      padding: 2px 6px;
+      font-size: 11px;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      box-shadow: 0 2px 6px rgba(27, 32, 38, 0.08);
+      white-space: nowrap;
+    }
+    .dim-label.measure {
+      background: #C66B3D;
+      color: #FFFFFF;
+      border-color: #A85227;
+    }
+    .dim-label.wall-preview {
+      background: #245782;
+      color: #FFFFFF;
+      border-color: #1A4264;
+    }
+    .dim-label.night {
+      background: rgba(28, 36, 48, 0.88);
+      color: #F4EFE6;
+      border-color: rgba(255, 255, 255, 0.16);
+    }
+  </style>
+</head>
+<body>
+  <div id="canvas-container">
+    <div id="labels-layer"></div>
+  </div>
+  <script type="module" src="./engine.js"></script>
+</body>
+</html>
